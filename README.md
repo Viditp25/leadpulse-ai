@@ -7,6 +7,7 @@
 
 ## Demo Walkthrough
 Watch the 1080p narrated walkthrough video: [demo/leadpulse_ai_demo.mp4](demo/leadpulse_ai_demo.mp4)
+Youtube link:https://youtu.be/aqXDZi7qtMM
 
 Scenarios demonstrated in the video:
 1. **Hinglish Discount + IGST Guardrail (`CUST-02`, Ahmedabad):** Extracts `100 rolls STR-FILM-500` at `12%` discount, computes inter-state `IGST (18%)`, flags `LOW_MARGIN` (`11.87% < 15%` floor), previews A4 Proforma PDF + UPI QR, and unlocks via Manager Approval → Tax Invoice.
