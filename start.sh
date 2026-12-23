@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+
+echo "Starting LeadPulse AI Backend on http://localhost:8000 ..."
+(
+  cd "$ROOT_DIR"
+  uvicorn backend.main:app --host 0.0.0.0 --port 8000 --reload
+) &
+BACKEND_PID=$!
+
+echo "Starting LeadPulse AI Frontend on http://localhost:5173 ..."
+(
+  cd "$ROOT_DIR/frontend"
+  npm run dev -- --host 0.0.0.0 --port 5173
+) &
+FRONTEND_PID=$!
+
+trap 'echo "Stopping servers..."; kill $BACKEND_PID $FRONTEND_PID 2>/dev/null || true' EXIT
+
+wait $BACKEND_PID $FRONTEND_PID

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "CUST-01",
+    "company_name": "Mahesh Industrial Group",
+    "contact_name": "Mahesh Kulkarni",
+    "phone": "+91-98220-00101",
+    "email": "procurement@maheshindustrial.demo",
+    "city": "Pune",
+    "state_name": "Maharashtra",
+    "state_code": "27",
+    "gstin": "27AABCM1001A1Z5",
+    "preferred_lang": "en",
+    "credit_limit": 500000.0,
+    "current_unpaid_balance": 80000.0,
+    "has_overdue_60_plus": 0
+  },
+  {
+    "id": "CUST-02",
+    "company_name": "Sakha Global EXIM",
+    "contact_name": "Rajesh Patel",
+    "phone": "+91-98250-00202",
+    "email": "sourcing@sakhaglobal.demo",
+    "city": "Ahmedabad",
+    "state_name": "Gujarat",
+    "state_code": "24",
+    "gstin": "24AABCS2002B1Z8",
+    "preferred_lang": "hi",
+    "credit_limit": 300000.0,
+    "current_unpaid_balance": 110000.0,
+    "has_overdue_60_plus": 0
+  },
+  {
+    "id": "CUST-03",
+    "company_name": "Deccan Agro Exports",
+    "contact_name": "Sandeep Deshmukh",
+    "phone": "+91-98230-00303",
+    "email": "accounts@deccanagro.demo",
+    "city": "Nashik",
+    "state_name": "Maharashtra",
+    "state_code": "27",
+    "gstin": "27AABCD3003C1Z2",
+    "preferred_lang": "mr",
+    "credit_limit": 200000.0,
+    "current_unpaid_balance": 175000.0,
+    "has_overdue_60_plus": 1
+  },
+  {
+    "id": "CUST-04",
+    "company_name": "Apex Food Products",
+    "contact_name": "Ananya Rao",
+    "phone": "+91-98450-00404",
+    "email": "supply@apexfoods.demo",
+    "city": "Bengaluru",
+    "state_name": "Karnataka",
+    "state_code": "29",
+    "gstin": "29AABCA4004D1Z9",
+    "preferred_lang": "en",
+    "credit_limit": 400000.0,
+    "current_unpaid_balance": 45000.0,
+    "has_overdue_60_plus": 0
+  }
+]

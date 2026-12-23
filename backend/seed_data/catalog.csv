@@ -1,0 +1,19 @@
+sku,name,category,unit,hsn_code,cost_price,list_price,min_margin_pct,moq,gst_rate_pct
+BOX-3PLY-S,3-Ply Corrugated Box (Small 12x10x8 in),Corrugated Boxes,pcs,4819,16.00,22.00,15.0,200,12.0
+BOX-5PLY-M,5-Ply Corrugated Box (Medium 18x14x12 in),Corrugated Boxes,pcs,4819,34.00,48.00,15.0,150,12.0
+BOX-7PLY-L,7-Ply Heavy Duty Export Box (24x18x16 in),Corrugated Boxes,pcs,4819,68.00,95.00,15.0,100,12.0
+STR-FILM-500,Machine Stretch Film Roll (500mm x 1500m 23mic),Stretch & Shrink Film,rolls,3920,760.00,980.00,15.0,50,18.0
+STR-FILM-MAN,Manual Stretch Film Roll (450mm x 300m 20mic),Stretch & Shrink Film,rolls,3920,210.00,285.00,15.0,60,18.0
+BOPP-TAPE-48,BOPP Self-Adhesive Packing Tape (48mm x 65m),Tapes & Adhesives,rolls,3919,24.00,35.00,15.0,300,18.0
+BOPP-TAPE-72,BOPP Heavy Duty Brown Tape (72mm x 100m),Tapes & Adhesives,rolls,3919,48.00,68.00,15.0,200,18.0
+BUB-WRAP-1M,Air Bubble Wrap Roll (1m x 100m 40gsm),Protective Packaging,rolls,3920,620.00,840.00,15.0,50,18.0
+BUB-WRAP-15M,Anti-Static Bubble Wrap Roll (1.5m x 100m),Protective Packaging,rolls,3920,980.00,1320.00,15.0,50,18.0
+PP-STRAP-12,PP Box Strapping Roll (12mm x 3000m Virgin),Strapping & Clips,rolls,3920,820.00,1100.00,15.0,50,18.0
+PET-STRAP-15,PET Heavy Strapping Roll (15.5mm x 1500m),Strapping & Clips,rolls,3920,1350.00,1800.00,15.0,50,18.0
+WOOD-PAL-STD,Heat-Treated Pinewood Pallet (1200x1000mm ISPM-15),Pallets & Crates,pcs,4415,640.00,890.00,15.0,50,12.0
+WOOD-PAL-EURO,Euro Standard Wooden Pallet (1200x800mm),Pallets & Crates,pcs,4415,590.00,820.00,15.0,50,12.0
+KRAFT-ROLL-120,Virgin Kraft Paper Roll (120 GSM 48in),Paper & Kraft,kg,4804,44.00,62.00,15.0,250,12.0
+LDPE-SHRINK-50,LDPE Shrink Film Roll (500mm 60mic),Stretch & Shrink Film,kg,3920,118.00,160.00,15.0,100,18.0
+EPE-FOAM-5MM,EPE Foam Sheet Roll (5mm x 1m x 100m),Protective Packaging,rolls,3921,1120.00,1520.00,15.0,50,18.0
+EDGE-PROT-50,Kraft Paper Edge Protector (50x50x4mm x 1m),Protective Packaging,pcs,4823,18.00,26.00,15.0,500,12.0
+SILICA-GEL-10G,Industrial Silica Gel Desiccant Pouch (10g),Moisture Control,pcs,3824,2.80,4.20,15.0,500,18.0
